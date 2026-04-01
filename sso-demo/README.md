@@ -1,3 +1,5 @@
+自动测试类位置：sso-demo/src/test/java/com/zoe/ssodemo/SsoDemoApplicationTests.java
+
 1.构建镜像
 docker build -t xxxxx:xxx
 docker image save xxxx
