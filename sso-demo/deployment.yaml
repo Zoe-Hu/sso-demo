@@ -1,0 +1,16 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: sso-demo
+spec:
+  template:
+    spec:
+      containers:
+        - name: sso-demo
+          image: sso-demo:v1.0
+          resources:
+            limits:
+              memory: "1Gi"
+              cpu: "0.5"
+      restartPolicy: Never
+  backoffLimit: 0
